@@ -1,0 +1,7 @@
+{
+  "name": "LensCraft AI - Photography Tutor",
+  "description": "An AI-powered photography mentor that analyzes your photos for composition, color, and lighting, providing actionable feedback and AI-enhanced visualizations to improve your skills.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
