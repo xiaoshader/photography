@@ -56,4 +56,6 @@ export interface AppState {
   refinementFeedback: string;
   downloadQuality: 'low' | 'medium' | 'high';
   persistentHistory: HistoryItem[];
+  useProAI: boolean;
+  isCreativeMode: boolean;
 }
